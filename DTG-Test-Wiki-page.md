@@ -1,1 +1,1 @@
-DTG is absolutely the man.
+DTG is absolutely the man all the time.
